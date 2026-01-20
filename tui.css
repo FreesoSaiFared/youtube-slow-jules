@@ -1,0 +1,25 @@
+/* tui.css */
+
+Container {
+    align: center middle;
+    padding: 1;
+}
+
+Input {
+    width: 80%;
+    margin: 1;
+}
+
+Button {
+    width: 80%;
+    margin: 1;
+}
+
+ProgressBar {
+    width: 80%;
+    margin: 1;
+}
+
+#status_label {
+    margin: 1;
+}

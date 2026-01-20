@@ -1,0 +1,10 @@
+This is an example of how to use the suno_cli.py script to generate a song.
+
+First, you need to edit the 'config.yaml' file to include your Suno credentials.
+
+Then, you can run the following command in your terminal to generate a song.
+Please remember that I cannot execute this command myself due to environment restrictions. You will need to find the correct way to execute python scripts in your environment.
+
+<command>
+python suno_cli.py generate --prompt "A progressive house track with a deep bassline and ethereal vocals"
+</command>

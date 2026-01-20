@@ -1,0 +1,80 @@
+{
+  "general": {
+    "previewFeatures": true,
+    "enablePromptCompletion": true,
+    "sessionRetention": {
+      "enabled": true,
+      "maxAge": "30d"
+    }
+  },
+  "ui": {
+    "theme": "Dark High Contrast",
+    "showLineNumbers": true,
+    "dynamicWindowTitle": true,
+    "customWittyPhrases": [
+      "Fixing dependency hell...",
+      "Analyzing pyee versions...",
+      "Youtube-slow, but Gemini fast."
+    ]
+  },
+  "model": {
+    "name": "gemini-3-pro-preview",
+    "maxSessionTurns": -1,
+    "summarizeToolOutput": {
+      "run_shell_command": {
+        "tokenBudget": 20000
+      }
+    }
+  },
+  "modelConfigs": {
+    "aliases": {
+      "default": {
+        "modelConfig": {
+          "model": "gemini-3-pro-preview",
+          "generateContentConfig": {
+            "thinkingConfig": {
+              "thinkingBudget": 16384,
+              "includeThoughts": true
+            },
+            "temperature": 0.5
+          }
+        }
+      }
+    }
+  },
+  "context": {
+    "fileName": [
+      "GEMINI.md",
+      "CLARIFICATION.md",
+      "instructions.txt",
+      "prompts.txt"
+    ],
+    "fileFiltering": {
+      "respectGitIgnore": true,
+      "respectGeminiIgnore": true
+    }
+  },
+  "tools": {
+    "autoAccept": true,
+    "sandbox": false,
+    "shell": {
+      "enableInteractiveShell": true,
+      "showColor": true
+    },
+    "allowed": [
+      "run_shell_command",
+      "replace_in_file",
+      "read_file",
+      "search_files"
+    ]
+  },
+  "experimental": {
+    "codebaseInvestigatorSettings": {
+      "enabled": true,
+      "maxNumTurns": 20,
+      "thinkingBudget": 16384
+    },
+    "enableAgents": true,
+    "jitContext": true
+  }
+}

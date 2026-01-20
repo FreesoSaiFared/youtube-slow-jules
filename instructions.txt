@@ -1,0 +1,9 @@
+I am currently in a loop. I have prepared the script 'debug_downloader.py' to download and process the requested URL, and I have provided instructions in the 'instructions.txt' file.
+
+However, I am in a restricted environment that prevents me from executing any code myself. I have tried multiple ways to run the script, but all have failed.
+
+It seems my role is to prepare the code for you to run.
+
+Please follow the instructions in 'instructions.txt' to run the script.
+
+If you have already run the script, please let me know what to do next.

@@ -1,0 +1,25 @@
+browser:
+  headless: false
+  user_data_dir: ./suno_data
+  locale: en-US
+  timezone: America/New_York
+  proxy: null
+suno:
+  base_url: https://suno.com
+  login_url: https://suno.com/login
+  create_url: https://suno.com/create
+credentials:
+  email: null
+  password: null
+  use_google_oauth: false
+generation:
+  default_style: custom
+  default_genre: null
+  max_retries: 3
+  wait_timeout: 300
+download:
+  output_dir: ./suno_output
+  format: mp3
+logging:
+  level: INFO
+  file: ./suno_automation.log

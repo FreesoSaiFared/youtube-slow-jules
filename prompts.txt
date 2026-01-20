@@ -1,0 +1,13 @@
+# Sample prompts for batch generation
+# One prompt per line - lines starting with # are ignored
+
+A catchy pop song about summer adventures
+A chill lo-fi hip hop beat for studying
+An energetic electronic dance track
+A melancholic acoustic ballad
+A funk song with groovy bassline
+A cinematic orchestral piece
+A reggae song about island life
+A heavy metal track with epic guitar solos
+A smooth jazz instrumental
+A synthwave track with 80s vibes
