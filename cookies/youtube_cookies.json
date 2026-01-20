@@ -1,0 +1,12 @@
+[
+  {
+    "name": "cookie_name",
+    "value": "cookie_value",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expirationDate": 1750000000,
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "Lax"
+  }
+]
