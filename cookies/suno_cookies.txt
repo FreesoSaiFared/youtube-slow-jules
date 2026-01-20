@@ -1,0 +1,5 @@
+# Netscape HTTP Cookie File
+# http://curl.haxx.se/rfc/cookie.html
+# This is a generated file!  Do not edit.
+
+.suno.com	TRUE	/	TRUE	1750000000	cookie_name	cookie_value
